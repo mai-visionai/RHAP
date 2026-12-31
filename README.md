@@ -7,7 +7,3 @@ RHAP is a risk-aware framework for prioritizing safety-critical hazards under co
 ## Code Availability
 
 The source code and reproducibility materials will be made available upon publication.
-
-## Status
-
-This repository is currently under preparation.
